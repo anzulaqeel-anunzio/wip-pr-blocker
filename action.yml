@@ -1,0 +1,21 @@
+# Developed for Anunzio International by Anzul Aqeel. Contact +971545822608 or +971585515742. Linkedin Profile: linkedin.com/in/anzulaqeel
+
+name: 'WIP PR Blocker'
+description: 'Blocks merging of WIP PRs.'
+author: 'Anzul Aqeel'
+inputs:
+  token:
+    description: 'GitHub Token'
+    required: true
+    default: '${{ github.token }}'
+  keywords:
+    description: 'Comma separated list of keywords'
+    default: 'WIP,wip,Work In Progress,Draft'
+runs:
+  using: 'node16'
+  main: 'index.js'
+branding:
+  icon: 'shield-off'
+  color: 'red'
+
+# Developed for Anunzio International by Anzul Aqeel. Contact +971545822608 or +971585515742. Linkedin Profile: linkedin.com/in/anzulaqeel
